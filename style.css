@@ -1,0 +1,21 @@
+body {  
+  background-color: blue; 
+  font-family: Arial, sans-serif; 
+  color:black; 
+  
+} 
+h1 { 
+  color: white;
+  text-decoration: underline; 
+  text-align: center;
+} 
+h2 { 
+  color: white;
+  }
+
+.chill {
+  background-color:darkblue;
+  color: white;
+  font-weight: bold;
+  border: 2px solid black;
+}
